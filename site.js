@@ -13,7 +13,7 @@ document.querySelectorAll('[data-lang]').forEach(function(b){b.classList.toggle(
 document.documentElement.classList.toggle('lang-en',en);document.documentElement.setAttribute('dir',en?'ltr':'rtl');
 document.querySelectorAll('.site-v4').forEach(function(w){w.classList.toggle('lang-en',en);w.setAttribute('dir',en?'ltr':'rtl')});return;}
 var c=t.closest('.chip');if(c){Array.prototype.forEach.call(c.parentElement.children,function(x){x.classList.remove('on')});c.classList.add('on');return;}
-var a=t.closest('a[href$=".html"]');if(a){document.querySelector('.hdr').classList.remove('mnav');}
+var a=t.closest('a[href$=".html"], a[href^="/"]');if(a){document.querySelector('.hdr').classList.remove('mnav');}
 },false);
 document.addEventListener('submit',function(e){e.preventDefault();var s=document.getElementById('sent');if(s)s.style.display='block';},false);
 })();
