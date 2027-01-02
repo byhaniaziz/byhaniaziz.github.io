@@ -17,7 +17,7 @@
   var have = {};
   var current = gal.querySelectorAll('img');
   for (var i = 0; i < current.length; i++) {
-    var n = (current[i].getAttribute('src') || '').split('/').pop();
+    var n = (current[i].getAttribute('src') || '').split('/').pop().split('?')[0];
     if (n) have[n.toLowerCase()] = true;
   }
 
