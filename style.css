@@ -79,6 +79,9 @@ html,body{margin:0;padding:0}
 .site-v4 .mtrack img{height:32px;width:auto;opacity:.9;object-fit:contain}
 .site-v4 .mtrack img.rnd{border-radius:7px}
 .site-v4 .mtrack img.tall{height:32px}
+.site-v4 .mtrack .woodkhan-logo{display:flex;flex:0 0 116px;align-items:center;justify-content:center;flex-direction:column;gap:0;width:116px;height:32px;box-sizing:border-box;opacity:1}
+.site-v4 .mtrack .woodkhan-symbol{display:block;height:12px;width:auto;max-width:100%;object-fit:contain}
+.site-v4 .mtrack .woodkhan-wordmark{display:block;width:104px;max-width:100%;height:auto;max-height:14px;object-fit:contain}
 @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* inner pages */
@@ -213,6 +216,9 @@ html,body{margin:0;padding:0}
   .site-v4 .brands .marquee{width:100%;flex:0 0 auto}
   .site-v4 .mtrack img{height:24px}
   .site-v4 .mtrack img.tall{height:24px}
+  .site-v4 .mtrack .woodkhan-logo{flex-basis:96px;width:96px;height:24px}
+  .site-v4 .mtrack .woodkhan-symbol{height:8px}
+  .site-v4 .mtrack .woodkhan-wordmark{width:84px;max-height:12px}
   .site-v4 .mtrack img.rnd{border-radius:5px}
   .site-v4 .pg{padding-top:calc(var(--nav-h) + 56px)}
   .site-v4 .two{grid-template-columns:1fr;gap:20px}
